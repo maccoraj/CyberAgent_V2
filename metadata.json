@@ -1,0 +1,5 @@
+
+{
+  "name": "Agentic Risk Assessment",
+  "description": "An intelligent agent that assists Information Security Analysts in performing threat modeling and risk assessments by analyzing system architecture, generating threat models, recommending security controls, and calculating residual risk."
+}
